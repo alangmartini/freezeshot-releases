@@ -1,7 +1,5 @@
 # FreezeShot
 
-Página de download do FreezeShot, um utilitário de barra de menus para macOS que congela a tela, recorta, anota e exporta capturas.
+A página de download do FreezeShot mudou para **https://freezeshot.godlybr.com**.
 
-**Baixar:** https://alangmartini.github.io/freezeshot-releases/
-
-Este repositório é gerado automaticamente a cada versão e guarda só a página e os instaladores (`download/`). Os arquivos aqui são sobrescritos no próximo deploy, então não os edite à mão.
+Este repositório só redireciona os endereços antigos de `alangmartini.github.io/freezeshot-releases` para o domínio novo, mantendo o caminho (por exemplo, `/download/FreezeShot-0.1.0.dmg`).

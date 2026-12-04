@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <!-- Mesma geometria de scripts/make-icon.swift, com o eixo y invertido. -->
-  <rect x="60" y="60" width="904" height="904" rx="210" fill="#0e161a"/>
-  <path d="M270 402V270H402M754 402V270H622M270 622V754H402M754 622V754H622" fill="none" stroke="#66f0c7" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M420 626L588 434" stroke="#fff" stroke-width="65" stroke-linecap="round"/>
-</svg>
